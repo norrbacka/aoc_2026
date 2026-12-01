@@ -1,0 +1,10 @@
+# Compiled Odin binaries (no extension on Linux)
+*
+!*/
+!*.odin
+!*.md
+!.gitignore
+!example.txt
+
+# Puzzle inputs are personal; Advent of Code asks not to publish them
+data.txt
